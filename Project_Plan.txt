@@ -1,0 +1,12 @@
+Project Plan
+
+Student ID: 2022WB86459
+
+Project: PMO Office
+
+Tasks:
+1. Create GitHub repository
+2. Clone repository to Linux VM
+3. Update inventory
+4. Commit changes
+5. Push changes to GitHub
